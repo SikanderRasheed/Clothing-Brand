@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Brand | Home Page</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/slick.min.css" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+
+    <style>
+        .category_sec .category_box .category_image {
+            min-height: 300px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .category_sec .category_box .category_image img {
+            min-height: 300px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top_bar">
+        <div class="container">
+            <div class="top_flex">
+                <div class="social_icons">
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/twitter.webp" alt="Twitter">
+                    </a>
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/facebook.webp" alt="facebook">
+                    </a>
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/instagram.webp" alt="instagram">
+                    </a>
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/youtube.webp" alt="youtube">
+                    </a>
+                </div>
+                <div class="free_shipping">
+                    <p>
+                        <img src="assets/images/icons/fire.webp" alt="Flames">
+                        Free shipping on all U.S. orders $50+
+                    </p>
+                </div>
+                <div class="top_btns">
+                    <div class="logIn">
+                        <a href="./login.html">
+                            Log In
+                        </a>
+                    </div>
+                    <div class="signUp">
+                        <a href="./signIn.html">
+                            Sign Up
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header Start -->
+    <header class="nav_bar px-md-5">
+        <div class="container-fluid px-md-5">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <div class="d-flex align-items-center justify-content-between w-100">
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav mr-auto gap-2">
+                            <li class="nav-item">
+                                <a class="nav-link" href="./index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="./about.html" aria-current="page">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./product.html">Shop</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Design Center</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Brands and Catalogs</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="logo">
+                        <a class="navbar-brand" href="#">
+                            <img src="assets/images/logo.webp" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="search_bar">
+                        <div class="search">
+                            <img src="assets/images/icons/search.webp" alt="Search" class="me-2">
+                            <input type="text" placeholder="Search...">
+                        </div>
+                        <div class="cart-wrapper">
+                            <div class="cart" id="cartIcon">
+                                <img src="assets/images/icons/cart.webp" alt="Cart" width="35" height="35">
+                                <span id="cart_items">2</span>
+                            </div>
+
+                            <!-- Cart Dropdown -->
+                            <div class="cart-dropdown" id="cartDropdown">
+                                <div
+                                    class="cart-header border-bottom pb-2 d-flex align-items-center justify-content-between">
+                                    <h4 class="mb-0 f-20 f700 text-black-dark">My Cart</h4>
+                                    <div class="img" style="cursor: pointer;">
+                                        <img src="assets/images/icons/cross_icon.png" alt="">
+                                    </div>
+                                </div>
+                                <div class="cart_content">
+                                    <div class="cart-item">
+                                        <img src="assets/images/cart_img.png" alt="Product" />
+                                        <div class="item-details">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <h5 class="f-16 f700 mb-0">Long Sleeve Overshirt, Khaki, 6</h5>
+                                                <div class="price">
+                                                    <p class="text-primary f-18 f800 mb-0">€8.95</p>
+                                                </div>
+                                            </div>
+                                            <p class="f-14 f300 text-light-gray paypal mb-3">
+                                                Boba etiam ut bulla tea est potus dilectus singulari <br
+                                                    class="d-lg-block d-none"> compositione saporum et
+                                                textuum.
+                                            </p>
+                                            <div
+                                                class="quantity-section d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center gap-2">
+                                                    <div
+                                                        class="quantity d-flex align-items-center justify-content-between">
+                                                        <button id="minus">-</button>
+                                                        <span id="quantity" class="text-primary f-18 f700">01</span>
+                                                        <button id="plus">+</button>
+                                                    </div>
+                                                    <div class="quantity_inp d-flex align-items-center gap-1">
+                                                        <span class="f-16 f400 text-light-gray">Bulk Qty:</span> <input
+                                                            type="text" placeholder="Type here..." />
+                                                    </div>
+                                                </div>
+                                                <div class="delete_btn">
+                                                    <button>
+                                                        <img src="assets/images/icons/delete_icon.png" alt="Delete"
+                                                            class="img-fluid">
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="cart-summary">
+                                        <div class="d-flex align-content-center justify-content-between">
+                                            <p class="f300 f-16 text-light-gray mb-2">Estimated Shipping: </p>
+                                            <p class="f400 f-16 text-light-gray mb-2">€<span id="shipping">10.59</span>
+                                            </p>
+                                        </div>
+                                        <div class="d-flex align-content-center justify-content-between">
+                                            <p class="f300 f-16 text-light-gray mb-0">Subtotal (excl. tax):</p>
+                                            <p class="f400 f-16 text-light-gray mb-0">€<span id="subtotal">19.54</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="checkout_btn">
+                                        <a href="./checkout.html" class="checkout-btn">CONTINUE TO CHECKOUT</a>
+                                    </div>
+                                </div>
+                                <div class="empty_cart mt-4">
+                                    <img src="assets/images/icons/empty_cart.png" alt="Cart Image" width="80"
+                                        height="90" class="img-fuild mx-auto d-block">
+                                    <p class="text-center text-light-gray f-18 f500 pt-3">You need Add Products in your
+                                        cart</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hamburger">
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- Header End -->
+    <!-- Category Sec Start -->
+    <section class="category_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="txt text-center">
+                        <h2 class="f-40 f600 mt-2 captilized mb-3 mb-md-5">
+                            Our Top Categories
+                        </h2>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 col-12">
+                    <div class="category_box">
+                        <div class="category_image">
+                            <img src="https://staticstoodio.com/wp-content/uploads/2025/07/02-4.jpg"
+                                alt="Category Image" class="img-fluid">
+                        </div>
+                        <h3 class="f-18 f600 text-black mb-0 mt-1 mb-3 mb-md-0">Sweatshirt</h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 col-12">
+                    <div class="category_box">
+                        <div class="category_image">
+                            <img src="https://staticstoodio.com/wp-content/uploads/2025/07/Rectangle368_979x.progressive.png-799x1024.webp"
+                                alt="Category Image" class="img-fluid">
+                        </div>
+                        <h3 class="f-18 f600 text-black mb-0 mt-1 mb-3 mb-md-0">Sweatshirt</h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 col-12">
+                    <div class="category_box">
+                        <div class="category_image">
+                            <img src="https://staticstoodio.com/wp-content/uploads/2025/07/Untitled-1_88b8bbd2-7b51-45bd-959a-5a1ada13b86f_978x.progressive-600x770.webp"
+                                alt="Category Image" class="img-fluid">
+                        </div>
+                        <h3 class="f-18 f600 text-black mb-0 mt-1 mb-3 mb-md-0">Sweatshirt</h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 col-12">
+                    <div class="category_box">
+                        <div class="category_image">
+                            <img src="https://staticstoodio.com/wp-content/uploads/2025/07/Charcoal-HTR-3c4043-600x770.jpg"
+                                alt="Category Image" class="img-fluid">
+                        </div>
+                        <h3 class="f-18 f600 text-black mb-0 mt-1 mb-3 mb-md-0">Sweatshirt</h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 col-12">
+                    <div class="category_box">
+                        <div class="category_image">
+                            <img src="https://staticstoodio.com/wp-content/uploads/2025/07/06.jpg" alt="Category Image"
+                                class="img-fluid">
+                        </div>
+                        <h3 class="f-18 f600 text-black mb-0 mt-1 mb-3 mb-md-0">Sweatshirt</h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 col-12">
+                    <div class="category_box">
+                        <div class="category_image">
+                            <img src="https://staticstoodio.com/wp-content/uploads/2025/07/02-4.jpg"
+                                alt="Category Image" class="img-fluid">
+                        </div>
+                        <h3 class="f-18 f600 text-black mb-0 mt-1 mb-3 mb-md-0">Sweatshirt</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Category Sec End -->
+    <!-- Inner Pages Banner Start -->
+    <!-- <section class="inner_banner">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="txt text-center">
+                        <div class="subheading mx-auto mb-2">
+                            <p>About Us</p>
+                        </div>
+                        <h1 class="f-53 f600 mb-4">The Story Behind <br class="d-lg-block d-none">the Vision</h1>
+                    </div>
+                </div>
+            </div>
+    </section> -->
+    <!-- Inner Pages Banner End -->
+    <!-- Products Start -->
+    <section class="products_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="txt text-center">
+                        <div class="subheading mx-auto mb-2">
+                            <p>trending products</p>
+                        </div>
+                        <h2 class="f-40 f600 mt-2 captilized mb-5">our trending Products</h2>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="side_bar">
+                        <div class="category pt-4">
+                            <h5 class="text-primary f-22 f700 mb-3">
+                                Category
+                            </h5>
+                            <ul class="p-0">
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">Crewnecks</span>
+                                    <span class="text-secondary f-16 f400">4</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">Hoodies</span>
+                                    <span class="text-secondary f-16 f400">24</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">T-Shirts</span>
+                                    <span class="text-secondary f-16 f400">1</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">Pants</span>
+                                    <span class="text-secondary f-16 f400">1</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">Shorts</span>
+                                    <span class="text-secondary f-16 f400">24</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">Youth & Baby</span>
+                                    <span class="text-secondary f-16 f400">1</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">Accessories</span>
+                                    <span class="text-secondary f-16 f400">24</span>
+                                </li>
+                                <!-- <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">Sweatshirts</span>
+                                    <span class="text-secondary f-16 f400">1</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">T-Shirts</span>
+                                    <span class="text-secondary f-16 f400">1</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">Tops</span>
+                                    <span class="text-secondary f-16 f400">1</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">Shoes</span>
+                                    <span class="text-secondary f-16 f400">1</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400">Sneakers</span>
+                                    <span class="text-secondary f-16 f400">1</span>
+                                </li> -->
+                            </ul>
+                        </div>
+                        <div class="gender pt-3">
+                            <h5 class="text-primary f-22 f700 mb-3">
+                                Gender
+                            </h5>
+                            <ul class="p-0">
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400 ">Women</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400 ">Men</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400 ">Unisex</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400 ">Boy</span>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="text-secondary f-16 f400 ">Girl</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="size pt-3">
+                            <h5 class="text-primary f-22 f700 mb-3">
+                                Size
+                            </h5>
+                            <ul class="p-0">
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <button class="text-secondary f-16 f600">XS <sup class="ms-1">16</sup></button>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <button class="text-secondary f-16 f600">S <sup class="ms-1">18</sup></button>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <button class="text-secondary f-16 f600">M <sup class="ms-1">16</sup></button>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <button class="text-secondary f-16 f600">L <sup class="ms-1">11</sup></button>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <button class="text-secondary f-16 f600">XL <sup class="ms-1">12</sup></button>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between mb-2">
+                                    <button class="text-secondary f-16 f600">2XL <sup class="ms-1">6</sup></button>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="color pt-3">
+                            <h5 class="text-primary f-22 f700 mb-3 mb-xl-4">
+                                Color
+                            </h5>
+                            <ul class="p-0">
+                                <li>
+                                    <span class="text-secondary f-16 f400 red"></span>
+                                </li>
+                                <li>
+                                    <span class="text-secondary f-16 f400 yellow"></span>
+                                </li>
+                                <li>
+                                    <span class="text-secondary f-16 f400 blue"></span>
+                                </li>
+                                <li>
+                                    <span class="text-secondary f-16 f400 purple"></span>
+                                </li>
+                                <li>
+                                    <span class="text-secondary f-16 f400 white"></span>
+                                </li>
+                                <li>
+                                    <span class="text-secondary f-16 f400 black"></span>
+                                </li>
+                                <li>
+                                    <span class="text-secondary f-16 f400 gray"></span>
+                                </li>
+                                <li>
+                                    <span class="text-secondary f-16 f400 green"></span>
+                                </li>
+                                <li>
+                                    <span class="text-secondary f-16 f400 brown"></span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-9">
+                    <div class="products_txt mb-5">
+                        <p class="text-black f-14 f600 uppercase inter mb-0">Showing 1–12 of 28 results</p>
+                        <div class="d-flex align-items-center justify-content-between gap-5 product_sorting">
+                            <p class="d-flex align-items-center justify-content-center gap-2 mb-0 ">
+                                <span class="text-black f-14 f600 uppercase me-1">VIEW</span>
+                                <span class="text-primary f-14 f600">2</span>
+                                <span class="text-primary f-14 f600">3</span>
+                                <span class="text-primary f-14 f600">4</span>
+                            </p>
+                            <p class="text-black f-14 f600 uppercase me-1 d-flex align-items-center mb-0">Default
+                                sorting <span class="box"></span></p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_1.webp" alt="Image" class="img-fluid"
+                                        style="margin-top: 30px">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Brisk</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Belted Quilted Trench Coat</h4>
+                                    <p class="text-primary f-16 f600 mb-5">$699.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_2.webp" alt="Image">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Driftpaw</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Chrome Panelled Track Pants</h4>
+                                    <p class="text-primary f-16 f600 mb-5">$129.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_3.webp" alt="Image">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Energence</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Classic Suede Ankle Boots</h4>
+                                    <p class="text-primary f-16 f600 mb-5">$269.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_4.webp" alt="Image">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Zenuro</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Conor Felted Coat</h4>
+                                    <p class="text-primary f-16 f600 mb-5">$689.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_5.webp" alt="Image">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Aceshow</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Crew Neck Wool Jumper</h4>
+                                    <p class="text-primary f-16 f600 mb-5">$259.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_6.webp" alt="Image">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Iguera</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Denim pencil Midi Skirt</h4>
+                                    <p class="text-primary f-16 f600 mb-5"><del
+                                            class="f400 text-dark f-14 me-1">$49.00</del> $29.00 <span
+                                            class="discount inter ms-2">-41% OFF</span></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_7.webp" alt="Image">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Zenuro</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Detailed Leather Skirt</h4>
+                                    <p class="text-primary f-16 f600 mb-5"><del
+                                            class="f400 text-dark f-14 me-1">$119.00</del> $89.00 <span
+                                            class="discount inter ms-2">-25% OFF</span></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_8.webp" alt="Image">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Appiation</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Drawstring Crossbody Bag</h4>
+                                    <p class="text-primary f-16 f600 mb-5">$69.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_9.webp" alt="Image">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Brisk</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Emille Cashmere Cardigan</h4>
+                                    <p class="text-primary f-16 f600 mb-5">$176.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_10.webp" alt="Image">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Driftpaw</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Fern Wide Leg Cargo Jeans</h4>
+                                    <p class="text-primary f-16 f600 mb-5">$259.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_11.webp" alt="Image">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Brisk</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Belted Quilted Trench Coat</h4>
+                                    <p class="text-primary f-16 f600 mb-5">$699.00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="hover_txt">
+                                    <a href="./product_inner.html">Add To Cart</a>
+                                </div>
+                                <div class="image pt-5">
+                                    <img src="assets/images/product_12.webp" alt="Image">
+                                    <div class="heart_image">
+                                        <img src="assets/images/icons/heart_icon.webp" alt="Heart">
+                                    </div>
+                                </div>
+                                <div class="cardTxt text-center">
+                                    <span class="text-black f-12 f600 inter">Brisk</span>
+                                    <h4 class="text-black f-16 f700 epilogue mb-0">Belted Quilted Trench Coat</h4>
+                                    <p class="text-primary f-16 f600 mb-5"><del
+                                            class="f400 text-dark f-14 me-1">$79.00</del> $59.00 <span
+                                            class="discount inter ms-2">-25% OFF</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Products End -->
+    <!-- Printing Start -->
+    <section class="print_sec mb-lg-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="txt text-center">
+                        <div class="subheading mb-2 mx-auto">
+                            <p>Can’t find what you’re looking for? </p>
+                        </div>
+                        <h2 class="f-40 f600 mt-2">Let’s Build It Together</h2>
+                        <p class="f-18 f400 mt-4 mb-4 pt-1 pb-1">Customize everything — from design to fabric — and
+                            create a product that’s totally <br class="d-lg-block d-none"> unique to you. Just upload
+                            your idea and we’ll take care of
+                            the rest.
+                        </p>
+                        <div class="icon">
+                            <img src="assets/images/icons/video-icon.webp" alt="Play Icon">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Printing End -->
+    <!-- Catalog Start -->
+    <!-- <section class="catalogs_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="txt text-center">
+                        <p class="f-16 f500">Our Catalogs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cataloge_wrapper">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="txt">
+                            <h2>modern</h2>
+                            <p class="f-18 f400 pt-xl-4">It was popularised in the 1960s <br
+                                    class="d-lg-block d-none">with the
+                                of
+                                Letraset sheets Lorem<br class="d-lg-block d-none"> containing Ipsum.</p>
+                            <div class="design_txt">
+                                <h2>desi<span>gns</span></h2>
+                            </div>
+                            <div class="sec_btnOne">
+                                <a href="javscript:;" class="f700">SHOP NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                    </div>
+                </div>
+            </div>
+            <div class="cataloge_image">
+                <img src="assets/images/catalog_img.webp" alt="catalog_img" class="img-fluid">
+            </div>
+        </div>
+    </section> -->
+    <!-- Catalog End -->
+    <!-- Footer Start -->
+    <footer class="footer_sec pb-0">
+        <div class="container">
+            <div class="footer_top">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="logo mb-5">
+                            <a href="./index.html">
+                                <img src="assets/images/footer_logo.webp" alt="Logo">
+                            </a>
+                        </div>
+                        <ul>
+                            <li class="mb-2 mb-sm-3">
+                                <a href="mailto:;" class="plus_jakarta">
+                                    <div class="icon">
+                                        <img src="assets/images/icons/mail.webp" alt="Mail">
+                                    </div>
+                                    <span class="f500 plus_jakarta">Info@website.com</span>
+                                </a>
+                            </li>
+                            <li class="mb-2 mb-sm-3">
+                                <a href="tel:;" class="plus_jakarta">
+                                    <div class="icon">
+                                        <img src="assets/images/icons/phone.webp" alt="phone">
+                                    </div>
+                                    <span class="f500 plus_jakarta">(000) 000-00000</span>
+                                </a>
+                            </li>
+                            <li class="mb-2 mb-sm-3">
+                                <a href="javascript:;" class="plus_jakarta">
+                                    <div class="icon">
+                                        <img src="assets/images/icons/location.webp" alt="location">
+                                    </div>
+                                    <span class="f500 plus_jakarta">18610 Klein Church RdKlein,<br
+                                            class="d-lg-block d-none"> Texas 77379</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="row mt-3 mt-sm-5 mt-lg-0">
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <h3 class="plus_jakarta f700 f-20 mb-2 mb-sm-4 pb-1">Useful links</h3>
+                                <ul>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="./index.html" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Home</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="./about.html" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">About</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Services</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="./product.html" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Shop</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Design Center </span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Brands & Catalogs</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <h3 class="plus_jakarta f700 f-20 mb-2 mb-sm-4 pb-1">Support</h3>
+                                <ul>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Contact Us</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="./terms-conditions.html" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Terms & Conditions</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="./privacy-policy.html" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Privacy Policy</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <h3 class="plus_jakarta f700 f-20 mb-2 mb-sm-4 pb-1">store hours</h3>
+                                <ul>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Monday 9:30am-5pm</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Tuesday-Thursday 9:30am-6pm</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Friday 9:30am-5pm</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_bottom">
+                <p class="f-16 f600 plus_jakarta mb-0">© Copyright 2025</p>
+                <img src="assets/images/payment-method.webp" alt="Payment Method">
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="./assets/js/slick.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>

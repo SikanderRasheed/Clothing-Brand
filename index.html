@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Brand | Home Page</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/slick.min.css" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top_bar">
+        <div class="container">
+            <div class="top_flex">
+                <div class="social_icons">
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/twitter.webp" alt="Twitter">
+                    </a>
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/facebook.webp" alt="facebook">
+                    </a>
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/instagram.webp" alt="instagram">
+                    </a>
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/youtube.webp" alt="youtube">
+                    </a>
+                </div>
+                <div class="free_shipping">
+                    <p>
+                        <img src="assets/images/icons/fire.webp" alt="Flames">
+                        Free shipping on all U.S. orders $50+
+                    </p>
+                </div>
+                <div class="top_btns">
+                    <div class="logIn">
+                        <a href="./login.html">
+                            Log In
+                        </a>
+                    </div>
+                    <div class="signUp">
+                        <a href="./signIn.html">
+                            Sign Up
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header Start -->
+    <header class="nav_bar px-md-5">
+        <div class="container-fluid px-md-5">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <div class="d-flex align-items-center justify-content-between w-100">
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav mr-auto gap-2">
+                            <li class="nav-item">
+                                <a class="nav-link" href="./index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="./about.html" aria-current="page">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./product.html">Shop</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Design Center</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Brands and Catalogs</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="logo">
+                        <a class="navbar-brand" href="#">
+                            <img src="assets/images/logo.webp" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="search_bar">
+                        <div class="search">
+                            <img src="assets/images/icons/search.webp" alt="Search" class="me-2">
+                            <input type="text" placeholder="Search...">
+                        </div>
+                        <div class="cart-wrapper">
+                            <div class="cart" id="cartIcon">
+                                <img src="assets/images/icons/cart.webp" alt="Cart" width="35" height="35">
+                                <span id="cart_items">2</span>
+                            </div>
+
+                            <!-- Cart Dropdown -->
+                            <div class="cart-dropdown" id="cartDropdown">
+                                <div
+                                    class="cart-header border-bottom pb-2 d-flex align-items-center justify-content-between">
+                                    <h4 class="mb-0 f-20 f700 text-black-dark">My Cart</h4>
+                                    <div class="img" style="cursor: pointer;">
+                                        <img src="assets/images/icons/cross_icon.png" alt="">
+                                    </div>
+                                </div>
+                                <div class="cart_content">
+                                    <div class="cart-item">
+                                        <img src="assets/images/cart_img.png" alt="Product" />
+                                        <div class="item-details">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <h5 class="f-16 f700 mb-0">Long Sleeve Overshirt, Khaki, 6</h5>
+                                                <div class="price">
+                                                    <p class="text-primary f-18 f800 mb-0">€8.95</p>
+                                                </div>
+                                            </div>
+                                            <p class="f-14 f300 text-light-gray paypal mb-3">
+                                                Boba etiam ut bulla tea est potus dilectus singulari <br
+                                                    class="d-lg-block d-none"> compositione saporum et
+                                                textuum.
+                                            </p>
+                                            <div
+                                                class="quantity-section d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center gap-2">
+                                                    <div
+                                                        class="quantity d-flex align-items-center justify-content-between">
+                                                        <button id="minus">-</button>
+                                                        <span id="quantity" class="text-primary f-18 f700">01</span>
+                                                        <button id="plus">+</button>
+                                                    </div>
+                                                    <div class="quantity_inp d-flex align-items-center gap-1">
+                                                        <span class="f-16 f400 text-light-gray">Bulk Qty:</span> <input
+                                                            type="text" placeholder="Type here..." />
+                                                    </div>
+                                                </div>
+                                                <div class="delete_btn">
+                                                    <button>
+                                                        <img src="assets/images/icons/delete_icon.png" alt="Delete"
+                                                            class="img-fluid">
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="cart-summary">
+                                        <div class="d-flex align-content-center justify-content-between">
+                                            <p class="f300 f-16 text-light-gray mb-2">Estimated Shipping: </p>
+                                            <p class="f400 f-16 text-light-gray mb-2">€<span id="shipping">10.59</span>
+                                            </p>
+                                        </div>
+                                        <div class="d-flex align-content-center justify-content-between">
+                                            <p class="f300 f-16 text-light-gray mb-0">Subtotal (excl. tax):</p>
+                                            <p class="f400 f-16 text-light-gray mb-0">€<span id="subtotal">19.54</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="checkout_btn">
+                                        <a href="./checkout.html" class="checkout-btn">CONTINUE TO CHECKOUT</a>
+                                    </div>
+                                </div>
+                                <div class="empty_cart mt-4">
+                                    <img src="assets/images/icons/empty_cart.png" alt="Cart Image" width="80"
+                                        height="90" class="img-fuild mx-auto d-block">
+                                    <p class="text-center text-light-gray f-18 f500 pt-3">You need Add Products in your
+                                        cart</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hamburger">
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- Header End -->
+    <!-- Banner Start -->
+    <section class="banner_sec">
+        <div class="particle_three">
+            <img src="assets/images/particle_3.webp" alt="Particle">
+        </div>
+        <div class="particle_two">
+            <img src="assets/images/particle_2.webp" alt="Particle">
+        </div>
+        <div class="particle_one">
+            <img src="assets/images/particle_1.webp" alt="Particle">
+        </div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="txt">
+                        <div class="subheading mb-2">
+                            <p>Action Wear Plus</p>
+                        </div>
+                        <h1 class="f-53 f600 mb-4">Bring Our customers <br class="d-lg-block d-none"> ideas to life in
+                            minutes</h1>
+                        <p class="f-16 f400">Lorem Ipsum has been the industry's standard dummy text ever since.</p>
+                        <div class="d-sm-flex align-items-center gap-4 mt-md-4 pt-3 banner_btns">
+                            <div class="sec_btnOne">
+                                <a href="javscript:;" class="f700">OUR SERVICES</a>
+                            </div>
+                            <div class="work_btn">
+                                <a href="javascript:;" class="f600">
+                                    How We Work
+                                    <img src="assets/images/icons/play-icon.webp" alt="Video Icon">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="sec_image">
+                        <img src="assets/images/banner_img.webp" alt="Image" class="img-fluid d-block mx-auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Banner End -->
+    <!-- Service Start -->
+    <section class="service_sec py-0">
+        <div class="row w-lg-auto w-100">
+            <div class="col-lg-3 p-0">
+                <div class="content_box">
+                    <h2 class="f-40 f600">
+                        Services
+                    </h2>
+                    <p class="f-16 f400">Lorem Ipsum has been the industry's standard dummy text ever since.</p>
+                </div>
+            </div>
+            <div class="col-lg-9 p-0">
+                <div class="row h-100">
+                    <div class="col pe-0">
+                        <div class="service_box serviceboxOne">
+                            <div class="service_img imageOne">
+                                <img src="assets/images/service-1.png" alt="Service" width="60" height="60"
+                                    class="img-fluid mx-auto d-block mb-3">
+                            </div>
+                            <h3 class="f-20 f600 text-center">Blank Apparel</h3>
+                        </div>
+                    </div>
+                    <div class="col p-0">
+                        <div class="service_box serviceboxTwo">
+                            <div class="service_img imageTwo">
+                                <img src="assets/images/service-2.png" alt="Service" width="60" height="60"
+                                    class="img-fluid mx-auto d-block mb-3">
+                            </div>
+                            <h3 class="f-20 f600 text-center">Printing </h3>
+                        </div>
+                    </div>
+                    <div class="col p-0">
+                        <div class="service_box serviceboxThree">
+                            <div class="service_img imageThree">
+                                <img src="assets/images/service-3.png" alt="Service" width="60" height="60"
+                                    class="img-fluid mx-auto d-block mb-3">
+                            </div>
+                            <h3 class="f-20 f600 text-center">Emrbriodery</h3>
+                        </div>
+                    </div>
+                    <div class="col p-0">
+                        <div class="service_box serviceboxFour">
+                            <div class="service_img imageFour">
+                                <img src="assets/images/service-4.png" alt="Service" width="60" height="60"
+                                    class="img-fluid mx-auto d-block mb-3">
+                            </div>
+                            <h3 class="f-20 f600 text-center">Labels</h3>
+                        </div>
+                    </div>
+                    <div class="col p-0">
+                        <div class="service_box serviceboxFive">
+                            <div class="service_img">
+                                <img src="assets/images/service-5.png" alt="Service" width="60" height="60"
+                                    class="img-fluid mx-auto d-block mb-3">
+                            </div>
+                            <h3 class="f-20 f600 text-center">Design Center</h3>
+                        </div>
+                    </div>
+                    <!-- <div class="col p-0">
+                        <div class="service_box">
+                            <img src="assets/images/icons/plus_icon.webp" alt="Service" class="mx-auto d-block mb-3">
+                            <h3 class="f-20 f600 text-center">More <br class="d-lg-block d-none"> Services</h3>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Service End -->
+    <!-- Wear Start -->
+    <section class="wear_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="image_One pb-1">
+                                <img src="assets/images/wear-1.webp" alt="Clothes" class="img-fluid">
+                            </div>
+                            <div class="image_Two mt-4">
+                                <img src="assets/images/wear-2.webp" alt="Clothes" class="img-fluid">
+                            </div>
+                        </div>
+                        <div class="col-6 p-0">
+                            <div class="image_Three pb-1">
+                                <img src="assets/images/wear-3.webp" alt="Clothes" class="img-fluid">
+                            </div>
+                            <div class="wear_btn">
+                                <div class="tell_icon mx-auto mt-4">
+                                    <img src="assets/images/icons/tell_icon.webp" alt="Tell Icon">
+                                </div>
+                                <p class="f-16 f600">Call us now</p>
+                                <a href="javascript:;" class="f-20 f600 text-center">
+                                    (281) 376-4300
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="txt">
+                        <div class="subheading mb-2">
+                            <p>Design your own Fashion Pieces</p>
+                        </div>
+                        <h2 class="f-40 f600 mt-2">Build Your Fashion Brand <br class="d-xl-block d-none"> in 4 Easy
+                            Steps</h2>
+                        <p class="f-18 f400 mt-2 mt-md-4 pt-1 mb-4">Launch your vision with ease. Whether you're
+                            starting from scratch or scaling up, we help you build your own fashion brand with the tools
+                            and flexibility you need.</p>
+                    </div>
+                    <!-- Accordian Start-->
+                    <div class="accordion" id="accordionPanelsStayOpenExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="panelsStayOpen-headingOne">
+                                <button class="accordion-button f-18 f500" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true"
+                                    aria-controls="panelsStayOpen-collapseOne">
+                                    Share Your Deisgn
+                                </button>
+                            </h2>
+                            <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show"
+                                aria-labelledby="panelsStayOpen-headingOne">
+                                <div class="accordion-body">
+                                    <p class="f-18 f400">Upload your design or book a free consultation with our
+                                        in-house fashion designer. We'll help you define the perfect product by browing
+                                        our library of premium fabric blends — from fit to finish.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="panelsStayOpen-headingTwo">
+                                <button class="accordion-button f-18 f500 collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo"
+                                    aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
+                                    Approve Your Mockup
+                                </button>
+                            </h2>
+                            <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse"
+                                aria-labelledby="panelsStayOpen-headingTwo">
+                                <div class="accordion-body">
+                                    <p class="f-18 f400">Our design team will create a digital mockup of your product.
+                                        You’ll get to review, refine, and approve it before production begins.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+                                <button class="accordion-button f-18 f500 collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseThree"
+                                    aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+                                    Select Your MOQ
+                                </button>
+                            </h2>
+                            <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse"
+                                aria-labelledby="panelsStayOpen-headingThree">
+                                <div class="accordion-body">
+                                    <p class="f-18 f400">Start small or scale up — we offer flexible minimum order
+                                        quantities starting at just 50 pieces per style.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="panelsStayOpen-headingFour">
+                                <button class="accordion-button f-18 f500 collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseFour"
+                                    aria-expanded="false" aria-controls="panelsStayOpen-collapseFour">
+                                    Production & Delivery
+                                </button>
+                            </h2>
+                            <div id="panelsStayOpen-collapseFour" class="accordion-collapse collapse"
+                                aria-labelledby="panelsStayOpen-headingFour">
+                                <div class="accordion-body">
+                                    <p class="f-18 f400"> We’ll bring your product to life with high-quality
+                                        manufacturing and ship it straight to your doorstep — fast and hassle-free.</p>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Accordian End-->
+                    <div class="sec_btnOne">
+                        <a href="javscript:;" class="f700">Upload Your Design</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Wear End -->
+    <!-- Design Center Start -->
+    <section class="design_sec">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="txt">
+                        <div class="subheading mb-2">
+                            <p>DESIGN CENTER</p>
+                        </div>
+                        <h2 class="f-40 f600 mt-2">Design On-Demand: Apparel Customization Made Simple</h2>
+                        <p class="f-18 f400 mt-4 pt-1 mb-0 subDesc">Whether you're customizing tees for your brand,
+                            uniforms for your team, or merch for your next event — our Design Center has you covered.
+                            We offer high-quality <strong>screen printing, direct-to-garment (DTG)</strong>, and
+                            <strong>embroidery</strong> on a wide
+                            range of apparel and accessories.
+                        </p>
+                        <p class="f-18 f400 mt-2 mb-3 subDesc">From bold logos to subtle detailing — you
+                            create it, we make it wearable.</p>
+                        <ul class="p-0 mb-3">
+                            <li class="f-18 f400 subDesc mb-1 text-light-gray">
+                                - No minimums on most items
+                            </li>
+                            <li class="f-18 f400 subDesc mb-1 text-light-gray">
+                                - Bulk pricing available
+                            </li>
+                            <li class="f-18 f400 subDesc mb-1 text-light-gray">
+                                - Fast turnaround, always
+                            </li>
+                        </ul>
+                        <p class="f-18 f600 mb-5 text-light-gray">Let’s design something great.</p>
+                        <div class="sec_btnOne">
+                            <a href="javscript:;" class="f700">Upload Your Design</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="sec_img">
+                        <img src="assets/images/design_img.webp" alt="Design Image" class="w-100">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Design Center End -->
+    <!-- Products Start -->
+    <section class="product_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="sec_content">
+                        <div class="txt">
+                            <div class="subheading mb-2">
+                                <p>DESIGN CENTER</p>
+                            </div>
+                            <h2 class="f-40 f600 mt-2">Discover Our Products</h2>
+                            <p class="f-18 f400 mt-2 mb-0 mb-sm-5 pb-3">The point of using Lorem Ipsum is that it has
+                            </p>
+                        </div>
+                        <div class="sec_btnOne mb-4 mb-sm-0">
+                            <a href="javscript:;" class="f700">ALL PRODUCTS</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-1"></div>
+                <div class="col-lg-11"></div>
+            </div>
+        </div>
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-lg-2">
+                </div>
+                <div class="col-lg-10 p-0">
+                    <button class="custom-prev slider_btn">
+                        <img src="assets/images/icons/right-arrow.webp" alt="Arrow">
+                    </button>
+                    <div class="product_slider">
+                        <div>
+                            <div class="card">
+                                <div class="img">
+                                    <img src="assets/images/product-1.webp" alt="Product"
+                                        class="img-fluid mx-auto w-100">
+                                </div>
+                                <div class="txt">
+                                    <h4 class="f-20 f500 text-center pt-2 mb-0">Product name</h4>
+                                    <p class="f-20 f600 text-center">$9.47</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="card">
+                                <div class="img">
+                                    <img src="assets/images/product-2.webp" alt="Product"
+                                        class="img-fluid mx-auto w-100">
+                                </div>
+                                <div class="txt">
+                                    <h4 class="f-20 f500 text-center pt-2 mb-0">Product name</h4>
+                                    <p class="f-20 f600 text-center">$9.47</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="card">
+                                <div class="img">
+                                    <img src="assets/images/product-3.webp" alt="Product"
+                                        class="img-fluid mx-auto w-100">
+                                </div>
+                                <div class="txt">
+                                    <h4 class="f-20 f500 text-center pt-2 mb-0">Product name</h4>
+                                    <p class="f-20 f600 text-center">$9.47</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="card">
+                                <div class="img">
+                                    <img src="assets/images/product-4.webp" alt="Product"
+                                        class="img-fluid mx-auto w-100">
+                                </div>
+                                <div class="txt">
+                                    <h4 class="f-20 f500 text-center pt-2 mb-0">Product name</h4>
+                                    <p class="f-20 f600 text-center">$9.47</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="card">
+                                <div class="img">
+                                    <img src="assets/images/product-1.webp" alt="Product"
+                                        class="img-fluid mx-auto w-100">
+                                </div>
+                                <div class="txt">
+                                    <h4 class="f-20 f500 text-center pt-2 mb-0">Product name</h4>
+                                    <p class="f-20 f600 text-center">$9.47</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="card">
+                                <div class="img">
+                                    <img src="assets/images/product-2.webp" alt="Product"
+                                        class="img-fluid mx-auto w-100">
+                                </div>
+                                <div class="txt">
+                                    <h4 class="f-20 f500 text-center pt-2 mb-0">Product name</h4>
+                                    <p class="f-20 f600 text-center">$9.47</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="card">
+                                <div class="img">
+                                    <img src="assets/images/product-3.webp" alt="Product"
+                                        class="img-fluid mx-auto w-100">
+                                </div>
+                                <div class="txt">
+                                    <h4 class="f-20 f500 text-center pt-2 mb-0">Product name</h4>
+                                    <p class="f-20 f600 text-center">$9.47</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="card">
+                                <div class="img">
+                                    <img src="assets/images/product-4.webp" alt="Product"
+                                        class="img-fluid mx-auto w-100">
+                                </div>
+                                <div class="txt">
+                                    <h4 class="f-20 f500 text-center pt-2 mb-0">Product name</h4>
+                                    <p class="f-20 f600 text-center">$9.47</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="custom-next slider_btn">
+                        <img src="assets/images/icons/right-arrow.webp" alt="Arrow">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Products End -->
+    <!-- Printing Start -->
+    <!-- <section class="print_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="txt text-center">
+                        <div class="subheading mb-2 mx-auto">
+                            <p>DESIGN CENTER</p>
+                        </div>
+                        <h2 class="f-40 f600 mt-2">Lorem ipsum dolor sit amet!</h2>
+                        <p class="f-18 f400 mt-4 mb-4 pt-1 pb-1">The point of using Lorem Ipsum is that it has a
+                            more-or-less normal distribution <br class="d-lg-block d-none"> of letters, as opposed to
+                            using 'Content here, content here.</p>
+                        <div class="icon">
+                            <img src="assets/images/icons/video-icon.webp" alt="Play Icon">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+    <!-- Printing End -->
+    <!-- Reviews Start -->
+    <section class="reviews_sec">
+        <div class="container position-relative z-0">
+            <div class="client_One">
+                <img src="assets/images/clients-1.webp" alt="Clients">
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="txt text-center">
+                        <div class="subheading mb-2 mx-auto">
+                            <p>TRUSTED REVIEWS</p>
+                        </div>
+                        <h2 class="f-40 f600 mt-2 pt-1 mb-3 mb-sm-5">Hear From our Happy Customers</h2>
+                    </div>
+                    <div class="slider_wrapper">
+                        <div class="testimonials_slider">
+                            <div>
+                                <div class="image">
+                                    <img src="assets/images/testi-avatar-1.webp" alt="review 1"
+                                        class="mx-auto d-block mb-3">
+                                </div>
+                                <div class="d-flex align-items-center justify-content-center gap-1 mb-2">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                </div>
+                                <div class="txt text-center">
+                                    <p class="f-18 f400">If you are going to use a passage of Lorem Ipsum, you need to
+                                        be
+                                        sure
+                                        there isn't
+                                        anything embarrassing hidden in the middle of text. All the Lorem Ipsum
+                                        generators
+                                        on the Internet tend to.</p>
+                                    <div class="about_customer">
+                                        <p class="f-18 mb-0 f600">Alec Oscar.</p>
+                                        <p class="mb-0 f-16">/ Happy Customer</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="image">
+                                    <img src="assets/images/testi-avatar-2.webp" alt="review 1"
+                                        class="mx-auto d-block mb-3">
+                                </div>
+                                <div class="d-flex align-items-center justify-content-center gap-1 mb-2">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                </div>
+                                <div class="txt text-center">
+                                    <p class="f-18 f400">If you are going to use a passage of Lorem Ipsum, you need to
+                                        be
+                                        sure
+                                        there isn't
+                                        anything embarrassing hidden in the middle of text. All the Lorem Ipsum
+                                        generators
+                                        on the Internet tend to.</p>
+                                    <div class="about_customer">
+                                        <p class="f-18 mb-0 f600">Alec Oscar.</p>
+                                        <p class="mb-0 f-16">/ Happy Customer</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="image">
+                                    <img src="assets/images/testi-avatar-3.webp" alt="review 1"
+                                        class="mx-auto d-block mb-3">
+                                </div>
+                                <div class="d-flex align-items-center justify-content-center gap-1 mb-2">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                    <img src="assets/images/icons/review.webp" alt="Star" class="img-fluid">
+                                </div>
+                                <div class="txt text-center">
+                                    <p class="f-18 f400">If you are going to use a passage of Lorem Ipsum, you need to
+                                        be
+                                        sure
+                                        there isn't
+                                        anything embarrassing hidden in the middle of text. All the Lorem Ipsum
+                                        generators
+                                        on the Internet tend to.</p>
+                                    <div class="about_customer">
+                                        <p class="f-18 mb-0 f600">Alec Oscar.</p>
+                                        <p class="mb-0 f-16">/ Happy Customer</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="client_Two">
+                <img src="assets/images/clients-2.webp" alt="Clients">
+            </div>
+        </div>
+    </section>
+    <!-- Reviews End -->
+    <!-- Brands Start -->
+    <section class="pt-0 brands_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="brands_wrapper">
+                        <div class="image">
+                            <img src="assets/images/brand-1.webp" alt="Brands">
+                        </div>
+                        <div class="image">
+                            <img src="assets/images/brand-2.webp" alt="Brands">
+                        </div>
+                        <div class="image">
+                            <img src="assets/images/brand-3.webp" alt="Brands">
+                        </div>
+                        <div class="image">
+                            <img src="assets/images/brand-4.webp" alt="Brands">
+                        </div>
+                        <div class="image">
+                            <img src="assets/images/brand-5.webp" alt="Brands">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Brands End -->
+    <!-- Footer Start -->
+    <footer class="footer_sec pb-0">
+        <div class="container">
+            <div class="footer_top">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="logo mb-5">
+                            <a href="./index.html">
+                                <img src="assets/images/footer_logo.webp" alt="Logo">
+                            </a>
+                        </div>
+                        <ul>
+                            <li class="mb-2 mb-sm-3">
+                                <a href="mailto:;" class="plus_jakarta">
+                                    <div class="icon">
+                                        <img src="assets/images/icons/mail.webp" alt="Mail">
+                                    </div>
+                                    <span class="f500 plus_jakarta">Info@website.com</span>
+                                </a>
+                            </li>
+                            <li class="mb-2 mb-sm-3">
+                                <a href="tel:;" class="plus_jakarta">
+                                    <div class="icon">
+                                        <img src="assets/images/icons/phone.webp" alt="phone">
+                                    </div>
+                                    <span class="f500 plus_jakarta">(000) 000-00000</span>
+                                </a>
+                            </li>
+                            <li class="mb-2 mb-sm-3">
+                                <a href="javascript:;" class="plus_jakarta">
+                                    <div class="icon">
+                                        <img src="assets/images/icons/location.webp" alt="location">
+                                    </div>
+                                    <span class="f500 plus_jakarta">18610 Klein Church RdKlein,<br
+                                            class="d-lg-block d-none"> Texas 77379</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="row mt-3 mt-sm-5 mt-lg-0">
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <h3 class="plus_jakarta f700 f-20 mb-2 mb-sm-4 pb-1">Useful links</h3>
+                                <ul>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="./index.html" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Home</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="./about.html" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">About</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Services</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="./product.html" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Shop</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Design Center </span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Brands & Catalogs</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <h3 class="plus_jakarta f700 f-20 mb-2 mb-sm-4 pb-1">Support</h3>
+                                <ul>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Contact Us</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="./terms-conditions.html" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Terms & Conditions</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="./privacy-policy.html" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Privacy Policy</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <h3 class="plus_jakarta f700 f-20 mb-2 mb-sm-4 pb-1">store hours</h3>
+                                <ul>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Monday 9:30am-5pm</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Tuesday-Thursday 9:30am-6pm</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Friday 9:30am-5pm</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_bottom">
+                <p class="f-16 f600 plus_jakarta mb-0">© Copyright 2025</p>
+                <img src="assets/images/payment-method.webp" alt="Payment Method">
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="./assets/js/slick.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script>
+
+    </script>
+</body>
+
+</html>

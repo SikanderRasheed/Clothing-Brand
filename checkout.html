@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Brand | CheckOut Page</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/slick.min.css" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+    <style>
+        .dropdownMenu {
+            transition: max-height 0.3s ease;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top_bar">
+        <div class="container">
+            <div class="top_flex">
+                <div class="social_icons">
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/twitter.webp" alt="Twitter">
+                    </a>
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/facebook.webp" alt="facebook">
+                    </a>
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/instagram.webp" alt="instagram">
+                    </a>
+                    <a href="javascript:;">
+                        <img src="assets/images/icons/youtube.webp" alt="youtube">
+                    </a>
+                </div>
+                <div class="free_shipping">
+                    <p>
+                        <img src="assets/images/icons/fire.webp" alt="Flames">
+                        Free shipping on all U.S. orders $50+
+                    </p>
+                </div>
+                <div class="top_btns">
+                    <div class="logIn">
+                        <a href="./login.html">
+                            Log In
+                        </a>
+                    </div>
+                    <div class="signUp">
+                        <a href="./signIn.html">
+                            Sign Up
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header Start -->
+    <header class="nav_bar px-md-5">
+        <div class="container-fluid px-md-5">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <div class="d-flex align-items-center justify-content-between w-100">
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav mr-auto gap-2">
+                            <li class="nav-item">
+                                <a class="nav-link" href="./index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="./about.html" aria-current="page">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./product.html">Shop</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Design Center</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Brands and Catalogs</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="logo">
+                        <a class="navbar-brand" href="#">
+                            <img src="assets/images/logo.webp" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="search_bar">
+                        <div class="search">
+                            <img src="assets/images/icons/search.webp" alt="Search" class="me-2">
+                            <input type="text" placeholder="Search...">
+                        </div>
+                        <div class="cart-wrapper">
+                            <div class="cart" id="cartIcon">
+                                <img src="assets/images/icons/cart.webp" alt="Cart" width="35" height="35">
+                                <span id="cart_items">2</span>
+                            </div>
+
+                            <!-- Cart Dropdown -->
+                            <div class="cart-dropdown" id="cartDropdown">
+                                <div
+                                    class="cart-header border-bottom pb-2 d-flex align-items-center justify-content-between">
+                                    <h4 class="mb-0 f-20 f700 text-black-dark">My Cart</h4>
+                                    <div class="img" style="cursor: pointer;">
+                                        <img src="assets/images/icons/cross_icon.png" alt="">
+                                    </div>
+                                </div>
+                                <div class="cart_content">
+                                    <div class="cart-item">
+                                        <img src="assets/images/cart_img.png" alt="Product" />
+                                        <div class="item-details">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <h5 class="f-16 f700 mb-0">Long Sleeve Overshirt, Khaki, 6</h5>
+                                                <div class="price">
+                                                    <p class="text-primary f-18 f800 mb-0">€8.95</p>
+                                                </div>
+                                            </div>
+                                            <p class="f-14 f300 text-light-gray paypal mb-3">
+                                                Boba etiam ut bulla tea est potus dilectus singulari <br
+                                                    class="d-lg-block d-none"> compositione saporum et
+                                                textuum.
+                                            </p>
+                                            <div
+                                                class="quantity-section d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center gap-2">
+                                                    <div
+                                                        class="quantity d-flex align-items-center justify-content-between">
+                                                        <button id="minus">-</button>
+                                                        <span id="quantity" class="text-primary f-18 f700">01</span>
+                                                        <button id="plus">+</button>
+                                                    </div>
+                                                    <div class="quantity_inp d-flex align-items-center gap-1">
+                                                        <span class="f-16 f400 text-light-gray">Bulk Qty:</span> <input
+                                                            type="text" placeholder="Type here..." />
+                                                    </div>
+                                                </div>
+                                                <div class="delete_btn">
+                                                    <button>
+                                                        <img src="assets/images/icons/delete_icon.png" alt="Delete"
+                                                            class="img-fluid">
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="cart-summary">
+                                        <div class="d-flex align-content-center justify-content-between">
+                                            <p class="f300 f-16 text-light-gray mb-2">Estimated Shipping: </p>
+                                            <p class="f400 f-16 text-light-gray mb-2">€<span id="shipping">10.59</span>
+                                            </p>
+                                        </div>
+                                        <div class="d-flex align-content-center justify-content-between">
+                                            <p class="f300 f-16 text-light-gray mb-0">Subtotal (excl. tax):</p>
+                                            <p class="f400 f-16 text-light-gray mb-0">€<span id="subtotal">19.54</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="checkout_btn">
+                                        <a href="./checkout.html" class="checkout-btn">CONTINUE TO CHECKOUT</a>
+                                    </div>
+                                </div>
+                                <div class="empty_cart mt-4">
+                                    <img src="assets/images/icons/empty_cart.png" alt="Cart Image" width="80"
+                                        height="90" class="img-fuild mx-auto d-block">
+                                    <p class="text-center text-light-gray f-18 f500 pt-3">You need Add Products in your
+                                        cart</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hamburger">
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- Header End -->
+    <!-- Inner Pages Banner Start -->
+    <section class="inner_banner">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="txt text-center">
+                        <div class="subheading mx-auto mb-2">
+                            <p>Check out</p>
+                        </div>
+                        <h1 class="f-53 f600 mb-4 text-capitalize">buy and pay</h1>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!-- Inner Pages Banner End -->
+    <!-- CheckOut Start -->
+    <section class="checkout_sec">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-9">
+                    <div class="steps d-flex flex-wrap align-items-center gap-3" id="stepIndicators">
+                        <div class="step active d-flex align-items-center gap-2">
+                            <div class="numb">
+                                <span class="f-18 f500">1</span>
+                            </div>
+                            <div class="txt">
+                                <span class="f-17 f500">Products</span>
+                            </div>
+                            <div class="arrow">
+                                <img src="assets/images/icons/right_angle_arrow.webp" alt="Arrow"
+                                    class="d-block ms-auto">
+                            </div>
+                        </div>
+                        <div class="step d-flex align-items-center gap-2">
+                            <div class="numb">
+                                <span class="f-18 f500">2</span>
+                            </div>
+                            <div class="txt">
+                                <span class="f-17 f500">Shipping</span>
+                            </div>
+                            <div class="arrow">
+                                <img src="assets/images/icons/right_angle_arrow.webp" alt="Arrow"
+                                    class="d-block ms-auto">
+                            </div>
+                        </div>
+                        <div class="step d-flex align-items-center gap-2">
+                            <div class="numb">
+                                <span class="f-18 f500">3</span>
+                            </div>
+                            <div class="txt">
+                                <span class="f-17 f500">Review & pay</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="trusted d-flex align-items-center justify-content-end gap-2">
+                        <div class="txt">
+                            <span class="f-16 f300 text-light-gray text-end d-block">Trusted to deliver <br
+                                    class="d-lg-block d-none"> <span class="text-primary f500">100M items</span> since
+                                2020</span>
+                        </div>
+                        <div class="img">
+                            <img src="assets/images/shirt_img.png" alt="Image" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="steps_details">
+                <div id="stepsContainer">
+                    <div class="step">
+                        <div class="row row_gap">
+                            <div class="col-lg-8">
+                                <div class="step_wrapper mb-5">
+                                    <div>
+                                        <div class="content">
+                                            <h4 class="f-18 f700">Long Sleeve Overshirt, Khaki, 6</h4>
+                                        </div>
+                                        <div class="image_details d-flex align-items-center gap-2">
+                                            <div class="img">
+                                                <img src="assets/images/cart_img.png" alt="Cart Image">
+                                            </div>
+                                            <div class="w-100">
+                                                <div class="d-flex align-center justify-content-between mb-1">
+                                                    <div>
+                                                        <span
+                                                            class="text-light f400 f-18 d-flex align-items-center gap-2">Color:
+                                                            <span
+                                                                class="f700 text-black d-flex align-items-center">Brown<span
+                                                                    class="brown_color"></span></span>
+                                                        </span>
+                                                    </div>
+                                                    <div>
+                                                        <a href="javascript:;"
+                                                            class="f-14 f400 text-primary text-decoration-underline">Change</a>
+                                                    </div>
+                                                </div>
+                                                <div class="d-flex align-center justify-content-between mb-2">
+                                                    <div>
+                                                        <span
+                                                            class="text-light f400 f-18 d-flex align-items-center gap-2">Size:
+                                                            <span
+                                                                class="f700 text-black d-flex align-items-center">Medium</span>
+                                                        </span>
+                                                    </div>
+                                                    <div>
+                                                        <a href="javascript:;"
+                                                            class="f-14 f400 text-primary text-decoration-underline">Change</a>
+                                                    </div>
+                                                </div>
+                                                <div class="d-flex flex-wrap w-sm-auto align-items-center gap-3">
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <span class="text-light f-16 f400">Qty:</span>
+                                                        <div
+                                                            class="quantity_increase d-flex align-items-center justify-content-between">
+                                                            <button id="decreaseQty">-</button>
+                                                            <span id="itemQty" class="text-primary f-18 f700">01</span>
+                                                            <button id="increaseQty">+</button>
+                                                        </div>
+                                                    </div>
+                                                    <div>
+                                                        <button class="print_btn text-primary f-16 f400">
+                                                            View Print File
+                                                            <img src="assets/images/icons/down_arrow.webp" alt="Arrow">
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="options d-flex align-items-center justify-content-between">
+                                            <div class="d-flex align-items-center justify-content-between w-50">
+                                                <div class="edit">
+                                                    <a class="text-primary f400 f-16">Edit </a>
+                                                </div>
+                                                <div class="duplicate">
+                                                    <a class="text-primary f400 f-16">Duplicate</a>
+                                                </div>
+                                                <div class="remove">
+                                                    <a class="text-primary f400 f-16">Remove</a>
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <span class="text-black f700 f-18">Price:
+                                                    <span class="text-primary">$34.43</span>
+                                                </span>
+                                            </div>
+                                        </div>
+                                        <div class="add_otherOne d-flex align-items-center gap-2">
+                                            <div class="plus_icon">
+                                                <span>+</span>
+                                            </div>
+                                            <div>
+                                                <h3 class="f-18 f700 mb-0">Add another product</h3>
+                                                <p class="f-14 f400 mb-0">
+                                                    Choose from your product templates or customize one of our 388
+                                                    premium
+                                                    products
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row row_gap">
+                                    <div class="col-lg-4 col-md-6 col-12">
+                                        <div class="card">
+                                            <div class="img mb-1">
+                                                <img src="assets/images/icons/cart_icon1.png" alt="Icon"
+                                                    class="img-fluid">
+                                            </div>
+                                            <div class="txt">
+                                                <h4 class="f-14 f700 text-black-dark text-capitalize">Quick
+                                                    fulfillment
+                                                </h4>
+                                                <p class="f-12 f300 text-gray-light pe-4 mb-0">
+                                                    Choose one of our 388 premium products to make your own!
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4 col-md-6 col-12">
+                                        <div class="card">
+                                            <div class="img mb-1">
+                                                <img src="assets/images/icons/cart_icon2.png" alt="Icon"
+                                                    class="img-fluid">
+                                            </div>
+                                            <div class="txt">
+                                                <h4 class="f-14 f700 text-black-dark text-capitalize">Crafted with
+                                                    care
+                                                </h4>
+                                                <p class="f-12 f300 text-gray-light pe-4 mb-0">
+                                                    All your products will be printed by our dedicated team.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4 col-md-6 col-12">
+                                        <div class="card">
+                                            <div class="img mb-1">
+                                                <img src="assets/images/icons/cart_icon3.png" alt="Icon"
+                                                    class="img-fluid">
+                                            </div>
+                                            <div class="txt">
+                                                <h4 class="f-14 f700 text-black-dark text-capitalize">We have your
+                                                    back
+                                                </h4>
+                                                <p class="f-12 f300 text-gray-light pe-4 mb-0">
+                                                    Didn't get your order? We’ll give you a refund or a free reship.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="order_summary">
+                                    <h3 class="f-20 f700 text-black-dark border-bottom px-3 pb-2">Order summary</h3>
+                                    <div
+                                        class="d-flex align-items-center justify-content-between border-bottom px-3 pb-2">
+                                        <p class="f-14 f300 text-light-gray mb-0">Products (1 item)</p>
+                                        <p class="f-16 f500 text-primary mb-0">$34.43</p>
+                                    </div>
+                                    <div class="px-3 pt-2">
+                                        <div class="d-flex align-items-center justify-content-between pb-2">
+                                            <p class="f-16 f700 text-black-dark mb-0">Subtotal*</p>
+                                            <p class="f-16 f500 text-primary mb-0">$34.43</p>
+                                        </div>
+                                        <p class="f-12 f300 text-light-gray"><span class="text-primary">*</span>This
+                                            price
+                                            isn't
+                                            final. Shipping and VAT will be added in the next step.</p>
+                                    </div>
+                                    <div class="px-3 pt-2">
+                                        <button class="f-18 f700 text-white next_step">
+                                            Continue to Shipping
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="row row_gap">
+                            <div class="col-lg-8">
+                                <div class="step_wrapper mb-4">
+                                    <h3 class="f-18 f700 mb-2">Shipping Address</h3>
+                                    <form>
+                                        <div class="inp name">
+                                            <input type="text" placeholder="Full name">
+                                        </div>
+                                        <div class="inp company">
+                                            <input type="text" placeholder="Company (optional)">
+                                        </div>
+                                        <div class="inp address">
+                                            <input type="text" placeholder="Address line 1">
+                                        </div>
+                                        <div class="inp number">
+                                            <input type="number" placeholder="Phone (optional)">
+                                        </div>
+                                        <div class="inp address">
+                                            <input type="text" placeholder="Address line 2 (optional)">
+                                        </div>
+                                        <div class="inp email">
+                                            <input type="text" placeholder="E-mail">
+                                        </div>
+                                        <div class="inp country">
+                                            <input type="text" placeholder="Country">
+                                        </div>
+                                        <div class="inp zipcode">
+                                            <input type="number" placeholder="Postal/Zip code">
+                                        </div>
+                                        <div class="inp city">
+                                            <input type="text" placeholder="City">
+                                        </div>
+                                    </form>
+                                </div>
+                                <div
+                                    class="d-flex flex-wrap align-items-center justify-content-between px-2 gap-4 gap-md-0">
+                                    <div class="d-flex flex-wrap w-sm-auto align-items-center gap-3">
+                                        <div class="back_btn">
+                                            <button class="text-white f-16 f700 text-uppercase prev_btn">
+                                                back
+                                            </button>
+                                        </div>
+                                        <div class="calculate_btn ">
+                                            <button class="text-white f-16 f700 text-uppercase next_step">
+                                                calculate shipping
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <span class="text-black f700 f-16">Subtotal:
+                                            <span class="text-primary f500">$34.43</span>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="order_summary">
+                                    <h3 class="f-20 f700 text-black-dark border-bottom px-3 pb-2">Order summary</h3>
+                                    <div
+                                        class="d-flex align-items-center justify-content-between border-bottom px-3 pb-2">
+                                        <p class="f-14 f300 text-light-gray mb-0">Products (1 item)</p>
+                                        <p class="f-16 f500 text-primary mb-0">$34.43</p>
+                                    </div>
+                                    <div class="px-3 pt-2">
+                                        <div class="d-flex align-items-center justify-content-between pb-2">
+                                            <p class="f-16 f700 text-black-dark mb-0">Subtotal*</p>
+                                            <p class="f-16 f500 text-primary mb-0">$34.43</p>
+                                        </div>
+                                        <p class="f-12 f300 text-light-gray"><span class="text-primary">*</span>This
+                                            price
+                                            isn't
+                                            final. Shipping and VAT will be added in the next step.</p>
+                                    </div>
+                                    <div class="px-3 pt-2">
+                                        <button class="f-18 f700 text-white next_step">
+                                            Continue to Shipping
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="products dropdown">
+                                    <div class="d-flex align-items-center justify-content-between border-bottom px-3 pb-2 dropdown-btn"
+                                        onclick="toggleDropdown(this)">
+                                        <h3 class="f-20 f700 text-black-dark mb-0">Products</h3>
+                                        <div class="img">
+                                            <img src="assets/images/icons/down_arrow.webp" alt="DownArrow">
+                                        </div>
+                                    </div>
+                                    <div class="dropdownMenu dropdown-content pt-2 px-3 pb-3" style="display: block;">
+                                        <div class="image_details d-flex align-items-center gap-2">
+                                            <div class="img">
+                                                <img src="assets/images/cart_img.png" alt="Cart Image">
+                                            </div>
+                                            <div>
+                                                <h3 class="f-18 f700">Long Sleeve Overshirt,<br
+                                                        class="d-lg-block d-none"> Khaki, 6</h3>
+                                                <span
+                                                    class="text-light f400 f-18 d-flex align-items-center gap-2">Color:
+                                                    <span class="f700 text-black d-flex align-items-center">Brown<span
+                                                            class="brown_color"></span></span>
+                                                </span>
+                                                <span class="text-light f400 f-18 d-flex align-items-center gap-2">Size:
+                                                    <span
+                                                        class="f700 text-black d-flex align-items-center">Medium</span>
+                                                </span>
+                                                <a href="javascript:;"
+                                                    class="f-16 f400 text-primary text-decoration-underline">
+                                                    Edit Products
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step step_three">
+                        <div class="row row_gap">
+                            <div class="col-lg-8">
+                                <div class="step_wrapper mb-4">
+                                    <h3 class="f-18 f700 mb-2">Payment Details</h3>
+                                    <form>
+                                        <div class="inp name w-100">
+                                            <label for="address" class="f-14 f300 text-primary mb-1">Billing
+                                                Address</label>
+                                            <select class="text-light-gray">
+                                                <option>
+                                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent
+                                                    vitae sodales sem
+                                                </option>
+                                            </select>
+                                        </div>
+                                    </form>
+                                    <ul class="nav nav-tabs mt-3 d-flex align-items-center gap-3" id="myTab"
+                                        role="tablist">
+                                        <li class="nav-item" role="presentation">
+                                            <button
+                                                class="nav-link paypal f-16 text-black-dark f300 d-flex align-items-center justify-content-start gap-2"
+                                                id="paypal-tab" data-bs-toggle="tab" data-bs-target="#paypal"
+                                                type="button" role="tab" aria-controls="paypal" aria-selected="false">
+                                                <b class="left-curve"></b>
+                                                <b class="right-curve"></b>
+                                                <img src="assets/images/icons/paypl.png" alt="Icon"
+                                                    class="img-fluid d-sm-block d-none">
+                                                PayPal
+                                            </button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button
+                                                class="nav-link cardPayment f-16 text-black-dark f300 d-flex align-items-center justify-content-start gap-2 active"
+                                                id="home-tab" data-bs-toggle="tab" data-bs-target="#home" type="button"
+                                                role="tab" aria-controls="home" aria-selected="true">
+                                                <img src="assets/images/icons/card_icon.png" alt="Card Icon"
+                                                    class="img-fluid d-sm-block d-none">
+                                                Payment Card
+                                            </button>
+                                        </li>
+                                    </ul>
+                                    <div class="tab-content" id="myTabContent">
+                                        <div class="tab-pane paypalContent fade pt-5" id="paypal" role="tabpanel"
+                                            aria-labelledby="paypal-tab">
+                                            1
+                                        </div>
+                                        <div class="tab-pane cardPaymentContent show active fade" id="home"
+                                            role="tabpanel" aria-labelledby="home-tab">
+                                            <div class="row">
+                                                <div class="col-lg-6 col-12">
+                                                    <div class="txt">
+                                                        <div class="d-flex flex-wrap align-items-center w-100 gap-2">
+                                                            <div class="d-flex align-items-center gap-2 payment_method">
+                                                                <img src="assets/images/icons/card_icon.png"
+                                                                    alt="Card Icon" class="img-fluid">
+                                                                <p class="text-primary text-primary f-14 f500 mb-0">
+                                                                    Payment
+                                                                    Card</p>
+                                                            </div>
+                                                            <div class="w-75">
+                                                                <img src="assets/images/payment-method.webp"
+                                                                    alt="payment_Method" class="img-fluid w-100">
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="d-flex align-items-center justify-content-between details">
+                                                            <p class="text-black-dark f-20 f700 mb-0">Enter your Card
+                                                                Details
+                                                            </p>
+                                                            <img src="assets/images/icons/right_angle_arrow.webp"
+                                                                alt="Arrow" class="img-fluid">
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-6 col-12">
+                                                    <div class="payment_left_content">
+                                                        <p class="text-light-gray f-14 font300">All fields are required
+                                                            unless marked otherwise.</p>
+                                                        <form>
+                                                            <div class="cardnumber w-100">
+                                                                <input type="text" placeholder="Card number">
+                                                            </div>
+                                                            <div class="d-flex align-items-center gap-2">
+                                                                <div class="date">
+                                                                    <input type="tel" id="date" placeholder="MM/YY" />
+                                                                </div>
+                                                                <div class="cvc">
+                                                                    <input type="tel" maxlength="3" placeholder="CVC">
+                                                                </div>
+                                                            </div>
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="add_otherOne d-flex align-items-center gap-2">
+                                        <div class="plus_icon">
+                                            <img src="assets/images/icons/safe_icon.png" alt="Safe_Icon">
+                                        </div>
+                                        <div>
+                                            <p class="f-14 f400 mb-0">
+                                                Your data is safe. We use industry-standard encryption to protect your
+                                                personal information.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="d-flex flex-wrap align-items-center justify-content-between px-2 gap-4 gap-md-0">
+                                    <div class="d-flex flex-wrap w-sm-auto align-items-center gap-3">
+                                        <div class="back_btn">
+                                            <button class="text-white f-16 f700 text-uppercase prev_btn">
+                                                back
+                                            </button>
+                                        </div>
+                                        <div class="calculate_btn">
+                                            <button class="text-white f-16 f700 text-uppercase next_btn"
+                                                data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                Pay securely now
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <span class="text-black f700 f-16">Subtotal:
+                                            <span class="text-primary f500">$34.43</span>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="order_summary">
+                                    <h3 class="f-20 f700 text-black-dark border-bottom px-3 pb-2">Order summary</h3>
+                                    <div class="d-flex align-items-center justify-content-between px-3 pb-2">
+                                        <p class="f-14 f300 text-light-gray mb-0">Fulfillment</p>
+                                        <p class="f-16 f700 text-black mb-0">$8.43</p>
+                                    </div>
+                                    <div class="d-flex align-items-center justify-content-between px-3 pb-2">
+                                        <p class="f-14 f300 text-light-gray mb-0">Fulfilled in United kingdom</p>
+                                        <img src="assets/images/icons/uk.png" alt="UK" class="img-fluid">
+                                    </div>
+                                    <div
+                                        class="d-flex align-items-center justify-content-between border-bottom px-3 pb-2">
+                                        <p class="f-14 f300 text-light-gray mb-0">Product (1 item)</p>
+                                        <p class="f-16 f700 text-black mb-0">$8.43</p>
+                                    </div>
+                                    <div class="d-flex align-items-center justify-content-between px-3 pb-2">
+                                        <p class="f-14 f300 text-light-gray mb-0">Shipping</p>
+                                        <p class="f-16 f700 text-black mb-0">$4.19</p>
+                                    </div>
+                                    <div
+                                        class="d-flex align-items-center justify-content-between border-bottom px-3 pb-2">
+                                        <p class="f-14 f300 text-light-gray mb-0">VAT</p>
+                                        <p class="f-16 f700 text-black mb-0">$2.49</p>
+                                    </div>
+                                    <div class="px-3 pt-2 mb-2">
+                                        <div class="d-flex align-items-center justify-content-between pb-2">
+                                            <p class="f-16 f700 text-black-dark mb-0">Subtotal*</p>
+                                            <p class="f-16 f500 text-primary mb-0">$40.43</p>
+                                        </div>
+                                        <div>
+                                            <div class="term_conditions d-flex align-items-center gap-2 mb-2">
+                                                <input type="checkbox" id="term_conditions">
+                                                <label for="term_conditions" class="f-14 f300 text-light-gray">I agree
+                                                    to Printful's <a href="javascript:;" class="text-blue">Terms of
+                                                        Service.</a></label>
+                                            </div>
+                                            <div class="helpful_guide d-flex align-items-start gap-2">
+                                                <input type="checkbox" id="helpful_guide" class="mt-1">
+                                                <label for="helpful_guide" class="f-14 f300 text-light-gray">I want to
+                                                    receive important updates and helpful guides via email from
+                                                    Printful. You can unsubscribe at any time.</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="px-3 pt-2">
+                                        <button class="f-18 f700 text-white next_step mb-3 next_btn"
+                                            data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                            Continue to Shipping
+                                        </button>
+                                        <p class="text-center f-14 f20 f300 text-light-gray">By completing this order,
+                                            <br class="d-lg-block d-none"> I
+                                            agree to Loremipsum <a href="javscript:;" class="text-blue">Terms of
+                                                Service</a>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="products dropdown">
+                                    <div class="d-flex align-items-center justify-content-between border-bottom px-3 pb-2 dropdown-btn"
+                                        onclick="toggleDropdown(this)">
+                                        <h3 class="f-20 f700 text-black-dark mb-0">Shipping Address</h3>
+                                        <div class="img">
+                                            <img src="assets/images/icons/down_arrow.webp" alt="DownArrow">
+                                        </div>
+                                    </div>
+                                    <div class="dropdownMenu dropdown-content pt-2 px-3 pb-3" style="display: block;">
+                                        <div class="shipping_address">
+                                            <p class="f-14 f20 f300 text-light-gray mb-0">asdasd</p>
+                                            <p class="f-14 f20 f300 text-light-gray mb-0">asdasd</p>
+                                            <p class="f-14 f20 f300 text-light-gray mb-0">asdasd</p>
+                                            <p class="f-14 f20 f300 text-light-gray mb-0">USA , 13221</p>
+                                            <p class="f-14 f20 f300 text-light-gray mb-0">+000 0000000</p>
+                                            <p class="f-14 f20 f300 text-light-gray mb-3">asdasd@gmail.com</p>
+                                            <a href="javascript:;"
+                                                class="f-16 f400 text-primary text-decoration-underline">
+                                                Edit shipping
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="products dropdown">
+                                    <div class="d-flex align-items-center justify-content-between border-bottom px-3 pb-2 dropdown-btn"
+                                        onclick="toggleDropdown(this)">
+                                        <h3 class="f-20 f700 text-black-dark mb-0">Products</h3>
+                                        <div class="img">
+                                            <img src="assets/images/icons/down_arrow.webp" alt="DownArrow">
+                                        </div>
+                                    </div>
+                                    <div class="dropdownMenu dropdown-content pt-2 px-3 pb-3" style="display: none;">
+                                        <div class="image_details d-flex align-items-center gap-2">
+                                            <div class="img">
+                                                <img src="assets/images/cart_img.png" alt="Cart Image">
+                                            </div>
+                                            <div>
+                                                <h3 class="f-18 f700">Long Sleeve Overshirt,<br
+                                                        class="d-lg-block d-none">
+                                                    Khaki, 6</h3>
+                                                <span
+                                                    class="text-light f400 f-18 d-flex align-items-center gap-2">Color:
+                                                    <span class="f700 text-black d-flex align-items-center">Brown<span
+                                                            class="brown_color"></span></span>
+                                                </span>
+                                                <span class="text-light f400 f-18 d-flex align-items-center gap-2">Size:
+                                                    <span
+                                                        class="f700 text-black d-flex align-items-center">Medium</span>
+                                                </span>
+                                                <a href="javascript:;"
+                                                    class="f-16 f400 text-primary text-decoration-underline">
+                                                    Edit Products
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- CheckOut End -->
+
+    <section class="">
+        <div class="container px-xl-5">
+            <div class="row">
+                <div class="col-xl-1"></div>
+                <div class="col-lg-5">
+                    <div class="card border-0">
+                        <div class="img">
+                            <img src="c:\Users\Softwareone(Pvt)Ltd\Downloads\Rectangle 9653.png" alt="Product" class="img-fluid mx-auto w-100">
+                        </div>
+                        <div class="txt">
+                            <h4 class="f-24 f500 text-center pt-2 mb-0 mt-2">Product name</h4>
+                            <!-- <p class="f-24 f600 text-center">$9.47</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="card border-0">
+                        <div class="img">
+                            <img src="c:\Users\Softwareone(Pvt)Ltd\Downloads\Rectangle 9654.png" alt="Product" class="img-fluid mx-auto w-100">
+                        </div>
+                        <div class="txt">
+                            <h4 class="f-24 f500 text-center pt-2 mb-0 mt-2">Product name</h4>
+                            <!-- <p class="f-24 f600 text-center">$9.47</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-1"></div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer Start -->
+    <footer class="footer_sec pb-0">
+        <div class="container">
+            <div class="footer_top">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="logo mb-5">
+                            <a href="javascript:;">
+                                <img src="assets/images/footer_logo.webp" alt="Logo">
+                            </a>
+                        </div>
+                        <ul>
+                            <li class="mb-2 mb-sm-3">
+                                <a href="mailto:;" class="plus_jakarta">
+                                    <div class="icon">
+                                        <img src="assets/images/icons/mail.webp" alt="Mail">
+                                    </div>
+                                    <span class="f500 plus_jakarta">Info@website.com</span>
+                                </a>
+                            </li>
+                            <li class="mb-2 mb-sm-3">
+                                <a href="tel:;" class="plus_jakarta">
+                                    <div class="icon">
+                                        <img src="assets/images/icons/phone.webp" alt="phone">
+                                    </div>
+                                    <span class="f500 plus_jakarta">(000) 000-00000</span>
+                                </a>
+                            </li>
+                            <li class="mb-2 mb-sm-3">
+                                <a href="javascript:;" class="plus_jakarta">
+                                    <div class="icon">
+                                        <img src="assets/images/icons/location.webp" alt="location">
+                                    </div>
+                                    <span class="f500 plus_jakarta">18610 Klein Church RdKlein,<br
+                                            class="d-lg-block d-none"> Texas 77379</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="row mt-3 mt-sm-5 mt-lg-0">
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <h3 class="plus_jakarta f700 f-20 mb-2 mb-sm-4 pb-1">Useful links</h3>
+                                <ul>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Home</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">About</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Services</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Shop</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Design Center </span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Brands & Catalogs</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <h3 class="plus_jakarta f700 f-20 mb-2 mb-sm-4 pb-1">Support</h3>
+                                <ul>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Contact Us</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Terms & Conditions</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Privacy Policy</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <h3 class="plus_jakarta f700 f-20 mb-2 mb-sm-4 pb-1">store hours</h3>
+                                <ul>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Monday 9:30am-5pm</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Tuesday-Thursday 9:30am-6pm</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2 mb-sm-3">
+                                        <a href="javascript:;" class="plus_jakarta">
+                                            <span class="f500 plus_jakarta">Friday 9:30am-5pm</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_bottom">
+                <p class="f-16 f600 plus_jakarta mb-0">© Copyright 2025</p>
+                <img src="assets/images/payment-method.webp" alt="Payment Method" class="img-fluid">
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Modal Code Start Here -->
+    <div class="checkOut_modal">
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close_btn">
+                        <button type="button" data-bs-dismiss="modal">
+                            <img src="./assets/images/icons/cross_ico.png" alt="Cross Ico" class="img-fluid">
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="modal_img mb-3">
+                            <img src="assets/images/modal_img.png" alt="Image" class="img-fluid d-block mx-auto">
+                        </div>
+                        <div class="modal_txt text-center">
+                            <h2 class="f-40 f700">Payment Successfull</h2>
+                            <p class="f-20 f400 text-black mb-1">Thank you for choosing Us, Your order will be generated
+                                based on your <br class="d-lg-block d-none"> delivery request </p>
+                            <p class="text-black f400 f-20 mb-1">the Receipt has been sent to your email.</p>
+                            <h4 class="text-primary f700 f-40 mb-0">#165423</h4>
+                            <p class="text-black f400 f-20">Tracking ID</p>
+                            <div class="contact_us">
+                                <p class="f-18 f400 pt-2">Please Contact us for any query</p>
+                                <a href="tel:;" class="text-primary f400 f-14">
+                                    +0(000)460-0000
+                                </a>
+                                <p class="f-18 f400 mt-2 mb-1">OR</p>
+                                <a href="mailto;;" class="text-primary f400 f-14">
+                                    emailus@lorem.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Code End Here -->
+
+    <script src="./assets/js/jquery.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="./assets/js/slick.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .color-select {
+            background-image: none;
+            padding-right: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <select id="attribute_color" name="attribute_color" class="form-control">
+        <option value="">Choose an option</option>
+        <option value="red">red</option>
+        <option value="blue">blue</option>
+        <option value="green">green</option>
+    </select>
+
+    <script>
+        document.getElementById('attribute_color').addEventListener('change', function () {
+            const selectedColor = this.value.toLowerCase();
+            const selectBox = this;
+
+            // Remove previous background color
+            selectBox.style.backgroundColor = '';
+
+            // Apply new background
+            if (selectedColor) {
+                selectBox.style.backgroundColor = selectedColor;
+            }
+        });
+    </script>
+</body>
+
+</html>
